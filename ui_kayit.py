@@ -108,10 +108,3 @@ class Ui_MainWindow(object):
         self.lbl_eposta.setText(_translate("MainWindow", "E-Posta Adresi"))
 
 
-if __name__ == "__main__":
-    app = QtWidgets.QApplication(sys.argv)
-    pencere = QtWidgets.QMainWindow()
-    ui = Ui_MainWindow()
-    ui.setupUi(pencere)
-    pencere.show()
-    sys.exit(app.exec_())

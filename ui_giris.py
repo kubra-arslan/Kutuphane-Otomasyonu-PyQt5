@@ -151,8 +151,3 @@ class GirisPenceresi(QtWidgets.QMainWindow, Ui_MainWindow):
             self.lbl_hata_2.setText(f"Hoş geldiniz, {kullanici}")
 
 
-if __name__ == "__main__":
-    app = QtWidgets.QApplication(sys.argv)
-    pencere = GirisPenceresi()
-    pencere.show()
-    sys.exit(app.exec_())
