@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>405</width>
+    <height>619</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>0</y>
+      <width>381</width>
+      <height>562</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QLabel" name="lbl_kisisel_takip_paneli">
+       <property name="text">
+        <string>Kullanıcı Kişisel Takip Paneli</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="frame">
+       <property name="frameShape">
+        <enum>QFrame::Shape::Box</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="0">
+         <widget class="QLabel" name="lbl_hosgeldin">
+          <property name="text">
+           <string>Hoş Geldin, Ad Soyad | Kullanıcı Adı:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0">
+         <layout class="QHBoxLayout" name="horizontalLayout_2">
+          <item>
+           <widget class="QLabel" name="label_2">
+            <property name="text">
+             <string>Puan: -- | Rozet: --</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout">
+            <item>
+             <widget class="QLabel" name="lbl_hak_1">
+              <property name="styleSheet">
+               <string notr="true">background-color: #ecf0f1;
+border: 1px solid #bdc3c7;
+border-radius: 4px;</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_hak_2">
+              <property name="styleSheet">
+               <string notr="true">background-color: #ecf0f1;
+border: 1px solid #bdc3c7;
+border-radius: 4px;</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_hak_3">
+              <property name="styleSheet">
+               <string notr="true">background-color: #ecf0f1;
+border: 1px solid #bdc3c7;
+border-radius: 4px;</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_uzerinizde_bulunan_kitaplar">
+       <property name="text">
+        <string>Şuan Üzerinizde Bulunan Kitaplar</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tbl_aktif_kitaplar">
+       <column>
+        <property name="text">
+         <string>Kitap Adı</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Alış Tarihi</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Son Teslim Tarihi</string>
+        </property>
+       </column>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_okuma_gecmisim">
+       <property name="text">
+        <string>Okuma Geçmişim</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tbl_okuma_gecmisi">
+       <column>
+        <property name="text">
+         <string>Kitap Adı</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Alış Tarihi</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Teslim Tarihi</string>
+        </property>
+       </column>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_guvenli_cikis">
+       <property name="text">
+        <string>Güvenli Çıkış</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>405</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
