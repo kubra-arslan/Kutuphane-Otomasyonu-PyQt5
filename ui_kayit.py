@@ -1,8 +1,4 @@
-# -*- coding: utf-8 -*-
-
-import sys
 from PyQt5 import QtCore, QtGui, QtWidgets
-
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -106,5 +102,4 @@ class Ui_MainWindow(object):
         self.btn_kayit_tamamla.setText(_translate("MainWindow", "Kayıt Ol"))
         self.btn_giris_don.setText(_translate("MainWindow", "Giriş Ekranına Dön"))
         self.lbl_eposta.setText(_translate("MainWindow", "E-Posta Adresi"))
-
-
+        self.setFixedSize(800, 800)

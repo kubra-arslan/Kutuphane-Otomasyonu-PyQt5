@@ -1,6 +1,4 @@
-import sys
 from PyQt5 import QtCore, QtGui, QtWidgets
-
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -118,36 +116,4 @@ class Ui_MainWindow(object):
         self.btn_kayit_ol.setText(_translate("MainWindow", "Kayıt Ol"))
         self.btn_ogrenci_sifremi_unutum.setText(_translate("MainWindow", "Şifremi Unuttum?"))
         self.tab_giris.setTabText(self.tab_giris.indexOf(self.tab_2), _translate("MainWindow", "Kullanıcı Girişi"))
-
-
-class GirisPenceresi(QtWidgets.QMainWindow, Ui_MainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setupUi(self)
-
-        self.btn_gorevli_giris.clicked.connect(self.gorevli_giris_kontrol)
-        self.btn_ogrenci_giris.clicked.connect(self.ogrenci_giris_kontrol)
-
-    def gorevli_giris_kontrol(self):
-        gorevli_no = self.txt_gorevli_no.text().strip()
-        sifre = self.txt_gorevli_sifre.text().strip()
-
-        if not gorevli_no or not sifre:
-            self.lbl_hata.setStyleSheet("color: red; font-weight: bold;")
-            self.lbl_hata.setText("Lütfen görevli no ve şifre alanlarını doldurun!")
-        else:
-            self.lbl_hata.setStyleSheet("color: green; font-weight: bold;")
-            self.lbl_hata.setText(f"Hoş geldiniz, Görevli: {gorevli_no}")
-
-    def ogrenci_giris_kontrol(self):
-        kullanici = self.txt_kullanici_adi.text().strip()
-        sifre = self.txt_ogrenci_sifre.text().strip()
-
-        if not kullanici or not sifre:
-            self.lbl_hata_2.setStyleSheet("color: red; font-weight: bold;")
-            self.lbl_hata_2.setText("Lütfen kullanıcı adı ve şifre alanlarını doldurun!")
-        else:
-            self.lbl_hata_2.setStyleSheet("color: green; font-weight: bold;")
-            self.lbl_hata_2.setText(f"Hoş geldiniz, {kullanici}")
-
-
+        self.setFixedSize(800, 800)

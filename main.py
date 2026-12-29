@@ -6,7 +6,6 @@ from ui_gorevli_paneli import Ui_MainWindow as Ui_Gorevli
 from ui_kullanıcı_kişisel_takip_paneli import Ui_MainWindow as Ui_Kullanici
 from database import Veritabani
 
-
 class SifreSifirlamaPenceresi(QtWidgets.QDialog):
     def __init__(self, rol, db, parent=None):
         super().__init__(parent)
@@ -64,7 +63,7 @@ class KayitPenceresi(QtWidgets.QMainWindow, Ui_Kayit):
     def __init__(self, giris_penceresi, db):
         super().__init__()
         self.setupUi(self)
-        self.setFixedSize(800, 540)
+        self.setFixedSize(800, 800)
         self.giris_penceresi = giris_penceresi
         self.db = db
 
@@ -112,7 +111,7 @@ class GorevliPenceresi(QtWidgets.QMainWindow, Ui_Gorevli):
     def __init__(self, giris_penceresi, db):
         super().__init__()
         self.setupUi(self)
-        self.setFixedSize(800, 540)
+        self.setFixedSize(800, 800)
         self.giris_penceresi = giris_penceresi
         self.db = db
 
@@ -122,14 +121,8 @@ class GorevliPenceresi(QtWidgets.QMainWindow, Ui_Gorevli):
         self.btn_sil.clicked.connect(self.kitap_sil_islem)
         self.btn_odunc_ver.clicked.connect(self.odunc_ver_islem)
         self.btn_iade_puan_guncelle.clicked.connect(self.iade_al_islem)
-
-        # Arama kutusuna yazdıkça kitaplar tablosunu anlık filtrele
         self.txt_kitap_ara.textChanged.connect(self.kitap_ara)
-
-        # Kitaplar tablosundan bir satıra tıklanınca kutuları otomatik doldur
         self.tbl_kitaplar.cellClicked.connect(self.secili_kitap_bilgisi_doldur)
-
-        # Aktif ödünç tablosundan bir satır seçildiğinde alttaki üye durum bilgisini ve akıllı öneriyi güncelle
         self.tbl_aktif_odunc.cellClicked.connect(self.secili_uye_bilgisi_goster)
 
         self.kitaplari_listele()
@@ -415,7 +408,7 @@ class KullaniciPenceresi(QtWidgets.QMainWindow, Ui_Kullanici):
     def __init__(self, giris_penceresi, db):
         super().__init__()
         self.setupUi(self)
-        self.setFixedSize(800, 540)
+        self.setFixedSize(800, 800)
         self.giris_penceresi = giris_penceresi
         self.db = db
 
@@ -485,7 +478,7 @@ class GirisPenceresi(QtWidgets.QMainWindow, Ui_Giris):
     def __init__(self):
         super().__init__()
         self.setupUi(self)
-        self.setFixedSize(800, 540)
+        self.setFixedSize(800, 800)
 
         self.db = Veritabani()
 
@@ -634,8 +627,6 @@ QTabBar::tab:selected {
     font-weight: bold;
 }
 """
-
-
 if __name__ == "__main__":
     app = QtWidgets.QApplication(sys.argv)
     app.setStyleSheet(STIL_QSS)
